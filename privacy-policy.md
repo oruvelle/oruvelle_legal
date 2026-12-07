@@ -1,4 +1,6 @@
-# ORUVELLE — Privacy Policy
+---
+title: ORUVELLE Privacy Policy
+---
 
 **Effective date:** December 7, 2026
 
@@ -193,7 +195,7 @@ For questions, privacy concerns, technical assistance or requests concerning thi
 
 **Application:** ORUVELLE
 
-**Developer:** [Jagannath Panigrahi]
+**Developer:** Jagannath Panigrahi
 
 **Country:** India
 
