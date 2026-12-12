@@ -1,12 +1,12 @@
 # Oruvelle privacy policy
 
-How Oruvelle handles information in its mobile and desktop apps and connected lighting services.
+How Oruvelle handles information in its mobile and desktop apps, its website and connected lighting services.
 
-**Effective date** 12 December 2026
+**Effective date** 13 December 2026
 
 ## About this policy
 
-Jagannath Panigrahi, based in India, provides the Oruvelle mobile app, the Oruvelle desktop app for Windows and Linux, and the services described below. This policy also covers how those apps exchange information with compatible Oruvelle lights and gateways.
+Jagannath Panigrahi, based in India, provides the Oruvelle mobile app, the Oruvelle desktop app for Windows and Linux, the Oruvelle website and the services described below. This policy also covers how those apps exchange information with compatible Oruvelle lights and gateways.
 
 You can set up and control compatible lights locally without an Oruvelle account. The mobile app offers optional online features where available. The desktop app uses a paired phone and local connections for home access. Features vary by operating system, app version and connected hardware.
 
@@ -40,9 +40,23 @@ You can set up and control compatible lights locally without an Oruvelle account
 
 **When capture runs.** You can start sync manually and use Stop or Quit to end it. If you enable Auto-sync on a supported system, fullscreen activity can start sync. On Windows, closing the window to the system tray may leave an active session running.
 
+## The Oruvelle website
+
+**Browsing the website.** Firebase Hosting delivers the website. Like any web server, it processes your IP address, browser details and the pages you request in order to deliver and secure the site. The website does not use advertising or analytics cookies. It keeps your shopping bag and sign-in session in your browser’s storage.
+
+**Abuse protection.** The website uses Firebase App Check with Google reCAPTCHA Enterprise, which evaluates browser and interaction signals to tell people apart from automated abuse before the website’s services answer.
+
+**Sign-in and bag.** You can sign in to the website with the same Google account you use in the mobile app. When you are signed in, your shopping bag is also stored with your account so it is there on your other devices. Products are not on sale yet. Before orders open, this policy will describe the order, delivery and payment information we process and name the payment provider.
+
+**Stories.** If you publish a story, the website shows your chosen public name, room type, story text, the Oruvelle products you mention and your room photograph to everyone. Your email address is never shown. Location and other metadata are removed from photographs before they are stored. If you report a story, we keep the report and your account identifier privately to review it. You can edit or delete your stories from the Account page; deleting a story also deletes its photograph.
+
+**Contact form.** When you send a message through the contact form, we store your name, topic, message and the verified email address of your Google account, and email the message to the Oruvelle inbox through Gmail so we can reply.
+
+**Delivery area check.** When you check whether we deliver to a PIN code, our server looks up that PIN code with the public India Post PIN code service (api.postalpincode.in). Only the PIN code is sent.
+
 ## Service providers and disclosures
 
-Google and Firebase provide sign-in, app integrity checks, remote access infrastructure, Android recovery and push notifications as described above. These services may process technical information such as IP addresses, app identifiers or device integrity information to operate and secure their services. See the [Google Privacy Policy](https://policies.google.com/privacy) and [Firebase privacy information](https://firebase.google.com/support/privacy).
+Google and Firebase provide sign-in, app and website integrity checks, remote access infrastructure, website hosting, Android recovery, push notifications and the email that delivers contact messages, as described above. These services may process technical information such as IP addresses, app identifiers or device integrity information to operate and secure their services. See the [Google Privacy Policy](https://policies.google.com/privacy) and [Firebase privacy information](https://firebase.google.com/support/privacy).
 
 This legal site is hosted on GitHub Pages. GitHub logs visitor IP addresses for security purposes. See [GitHub’s Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages). App stores and operating system providers may also process information under their own privacy policies.
 
@@ -58,7 +72,7 @@ Local settings and credentials are managed separately from your cloud account. U
 
 You can manage app permissions in your device settings, disable optional features, manage home access, and stop active sync sessions. Turning off a permission can affect the feature that uses it.
 
-To delete your Oruvelle account and associated account data, open **Settings → Account → Delete account** on the phone. You may need to confirm your identity again. You can also [request deletion without the app](support.html#account-deletion). Local home configurations, hardware settings and copies kept through exports or backups may require separate removal.
+To delete your Oruvelle account and associated account data, open **Settings → Account → Delete account** on the phone. You may need to confirm your identity again. You can also [request deletion without the app](support.html#account-deletion). Deleting your account also deletes your website data: your stories and their photographs, the story reports you made, your contact messages and your shopping bag. Local home configurations, hardware settings and copies kept through exports or backups may require separate removal.
 
 Where applicable, you can contact us to request access, correction or deletion of your information, exercise other privacy rights, or raise a grievance. We may ask for enough information to verify your request.
 
