@@ -1,50 +1,75 @@
-# ORUVELLE — Privacy Policy
+# Oruvelle privacy policy
 
-**Effective date:** December 7, 2026
+How Oruvelle handles information in its mobile and desktop apps and connected lighting services.
+
+**Effective date** 12 December 2026
 
 ## About this policy
 
-Jagannath Panigrahi, based in India, provides the ORUVELLE mobile app and is the contact for this policy. The policy covers the app and its use of compatible ORUVELLE firmware and the bundled SDK, including the Gateway, Table Lamp and Play Gradient.
+Jagannath Panigrahi, based in India, provides the Oruvelle mobile app, the Oruvelle desktop app for Windows and Linux, and the services described below. This policy also covers how those apps exchange information with compatible Oruvelle lights and gateways.
 
-Core lighting control runs over Bluetooth or your local network and does not require a cloud account or internet connection. This version has no ORUVELLE cloud account, remote control service, Alexa or Google Home integration. The mobile app has no advertising, behavioural tracking, remote analytics or remote crash-reporting integration.
+You can set up and control compatible lights locally without an Oruvelle account. The mobile app offers optional online features where available. The desktop app uses a paired phone and local connections for home access. Features vary by operating system, app version and connected hardware.
 
-## Information and permissions
+## Home setup and mobile permissions
 
-- **Home and lighting settings.** The app stores information such as home and room names, device identifiers, lighting preferences, scenes, schedules and entertainment settings. The app and compatible products exchange settings, commands, device status and lighting effects locally to operate your home.
-- **Bluetooth, Nearby Devices and local network.** These permissions support discovery, setup and control. Android 11 and earlier gate Bluetooth scanning behind a location permission. ORUVELLE uses that permission for nearby device discovery.
-- **Wi-Fi and credentials.** The app can store the network name and password you enter and use them to set up compatible products. Wi-Fi credentials and home security keys are stored in the phone’s platform secure storage. Compatible firmware stores the network and pairing settings it needs to reconnect and operate. The SDK supports encrypted device storage in the production firmware profile.
-- **Camera.** If you use the scanner, the app uses the camera to read compatible device setup and home invitation codes. Scanning takes place on your device.
-- **Notifications.** On supported platforms, the app may request permission to display notifications about your home or an active Music Sync session.
-- **Android Music Sync.** On supported Android versions, Music Sync processes eligible audio playing on your phone and sends lighting effects over the local connection. Android labels the audio permission “Microphone” and also asks for media projection permission. The feature uses playback audio only. It does not open the microphone, capture screen images, save the captured audio or upload it to ORUVELLE. You can stop Music Sync at any time.
-- **Play Gradient USB.** Compatible firmware can receive colour and brightness frames over USB from a connected computer. The light uses these frames to render effects. Software on the computer determines how those frames are generated.
-- **Motion Sense.** Supported hardware uses changes in Wi-Fi radio signals to sense movement. When you start a recording on compatible hardware, the device sends radio measurements to the app. A recording can reflect movement or stillness in the area during the recording period. You can discard it or explicitly save it as a JSON file. The operating system or storage provider you select handles the saved file. ORUVELLE does not automatically upload recordings.
+**Home and device settings.** The apps and compatible products use home and room names, device identifiers, settings, commands and status to set up and control your lighting. Scenes, schedules and entertainment preferences are stored where needed to run those features. When you provide a Wi-Fi network name and password for setup, the phone passes them to the compatible product so it can join and reconnect to the network.
 
-## Sharing and support
+**Bluetooth and local networking.** The mobile app uses Bluetooth and local network access to find, configure and control supported products. Android may ask for Nearby Devices permission or, on Android 11 and earlier, location permission to scan for Bluetooth devices. Oruvelle uses that location permission for Bluetooth discovery.
 
-The app and compatible firmware exchange information with devices in your home for setup, control and features that you activate. ORUVELLE does not sell personal information or share it with advertisers or data brokers.
+**Camera and codes.** When you open the scanner, the app processes camera images on the phone to read setup, invitation or desktop pairing codes. Home invitations give the recipient the access associated with the invitation. Share them with people you want to grant access to.
 
-If you email us, we receive your email address, message and any information or files you include. We use them to respond, troubleshoot and handle privacy requests. Email providers process messages to deliver and store them. We may disclose information where required by law. App stores, operating systems and storage providers may process information under their own privacy policies.
+**Android Music Sync.** This feature analyses eligible audio played by your phone and sends lighting effects to compatible lights. Android asks for media projection and audio permission and may label the latter Microphone. This feature uses eligible playback audio. It does not record microphone audio or screen images, and Oruvelle does not save or upload the captured audio.
 
-## Storage and retention
+**Motion Sense.** Supported hardware can detect movement through changes in Wi-Fi signals. If you start a recording, the app receives measurements that can reflect movement or stillness in the area. You can discard the recording or export a JSON file to a destination you choose. Oruvelle does not automatically upload these recordings.
 
-The app and lighting devices retain settings and credentials as needed to operate your home. Remove configurations in the app where available or use your operating system’s app storage controls. Clear app data where supported or uninstall the app, subject to how your operating system handles secure storage and backups. To erase configuration on lighting hardware, follow the applicable device reset procedure.
+**Android recovery.** On supported devices, Google Play services Block Store stores recovery information, including home access credentials, to help restore access. Oruvelle enables Google cloud backup for this information only when Block Store reports that end-to-end encryption is available.
 
-Delete saved Motion Sense files from the location where you exported them. Copies you shared, backed up or saved with another provider may need to be removed separately. We retain support correspondence for as long as needed to handle and follow up on the request or meet applicable obligations.
+## Accounts, remote access and notifications
+
+**Optional Google sign-in.** When you sign in with Google, Oruvelle uses Firebase Authentication to manage your account and session. This uses an account identifier and profile details supplied by Google, such as your name, email address and profile image. Oruvelle does not receive your Google password. On supported Android releases, Firebase App Check uses Play Integrity to help prevent abuse of the service.
+
+**Remote access.** If you link a compatible Gateway for remote access, Oruvelle uses Firebase to connect your account to the home and relay authorised commands and device status. The service processes account and home identifiers, access and link records, and the messages needed to route requests and responses. You can manage remote access and remove a link where the feature is available.
+
+**Notifications and updates.** Firebase Cloud Messaging uses a registration token to deliver supported notifications. A token can be associated with a signed-in account for home events or subscribed to topics for supported device models. Notifications may show information about home events or firmware updates. You can manage notification preferences in the app and in your device settings. The app may also retrieve firmware update information from an online host.
+
+## Desktop pairing and capture
+
+**Pairing and device control.** The desktop app stores local pairing credentials and preferences after you pair it with your phone. These let the computer access the selected home and control compatible lights. You can remove a paired computer to revoke its access.
+
+**Screen Sync and Music Sync.** While screen sync is active, the desktop app analyses screen pixels to produce lighting colours and brightness. Music Sync and supported audio-reactive screen modes analyse playback from the selected computer audio output to derive effects such as audio levels and beats. Oruvelle processes the source images and audio on your computer and does not save or upload them. Compatible lights receive derived lighting information over your local network or USB, depending on your setup.
+
+**When capture runs.** You can start sync manually and use Stop or Quit to end it. If you enable Auto-sync on a supported system, fullscreen activity can start sync. On Windows, closing the window to the system tray may leave an active session running.
+
+## Service providers and disclosures
+
+Google and Firebase provide sign-in, app integrity checks, remote access infrastructure, Android recovery and push notifications as described above. These services may process technical information such as IP addresses, app identifiers or device integrity information to operate and secure their services. See the [Google Privacy Policy](https://policies.google.com/privacy) and [Firebase privacy information](https://firebase.google.com/support/privacy).
+
+This legal site is hosted on GitHub Pages. GitHub logs visitor IP addresses for security purposes. See [GitHub’s Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages). App stores and operating system providers may also process information under their own privacy policies.
+
+If you contact support, we receive your email address, message and any attachments you send. We and our email provider use that information to receive, respond to and follow up on your request. We may disclose information when required by law. Oruvelle does not sell personal information or share it with advertisers or data brokers.
+
+## Security and retention
+
+The apps use platform secure storage for supported credentials. Compatible products keep the configuration they need to operate. Cloud account and home-link records are used for as long as they are needed to provide those features. We may keep limited information for as long as needed to resolve support requests or disputes, protect the service, or meet legal obligations.
+
+Local settings and credentials are managed separately from your cloud account. Use the app’s available removal controls, your operating system’s storage and backup settings, or the applicable device reset procedure to remove local data. Exported recordings and copies you shared or stored elsewhere can be deleted from their respective locations.
 
 ## Your choices and rights
 
-You can manage permissions in your device settings. Turning off a permission may disable the related feature. You can contact us to ask about your data, request access, correction or deletion where applicable, or raise a privacy grievance. This release has no ORUVELLE cloud account to delete.
+You can manage app permissions in your device settings, disable optional features, manage home access, and stop active sync sessions. Turning off a permission can affect the feature that uses it.
+
+To delete your Oruvelle account and associated account data, open **Settings → Account → Delete account** on the phone. You may need to confirm your identity again. You can also [request deletion without the app](support.html#account-deletion). Local home configurations, hardware settings and copies kept through exports or backups may require separate removal.
+
+Where applicable, you can contact us to request access, correction or deletion of your information, exercise other privacy rights, or raise a grievance. We may ask for enough information to verify your request.
 
 ## Children’s privacy
 
-ORUVELLE is a general-purpose smart lighting product. The app does not require an account or knowingly collect personal information from children through an ORUVELLE online service.
+Oruvelle is a general-purpose lighting product. We do not knowingly collect personal information from children through our online services. If you believe a child has provided personal information to us, contact us so we can review and remove it as appropriate.
 
 ## Changes to this policy
 
-We will update this policy when our data practices change. The effective date identifies the version of this policy.
+We will update this page when our privacy practices change. The effective date identifies the current version.
 
-## Contact and grievances
+## Contact
 
-For support, privacy requests or grievances, email [oruvelle@gmail.com](mailto:oruvelle@gmail.com).
-
-**Developer:** Jagannath Panigrahi, India
+For privacy requests or grievances, email Jagannath Panigrahi at [oruvelle@gmail.com](mailto:oruvelle@gmail.com).
